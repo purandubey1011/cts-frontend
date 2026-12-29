@@ -1,8 +1,31 @@
-# React + Vite
+# Cross The Skylimits: Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The student platform of Cross The Skylimits, which helps students plan their studies abroad. The backend is in [cts-roadmap](https://github.com/purandubey1011/cts-roadmap).
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Student dashboard, profile and roadmap pages
+- Internship applications
+- Portfolio pages with Razorpay payment
+- Essay editing and Common App review services
+- Admin pages for students, roadmaps, internships and portfolios
+- Google login
+
+## Tech stack
+
+React, Vite, Redux Toolkit, React Router, Axios, Tailwind CSS, Razorpay
+
+## Run it
+
+Create a `.env` file with your own values for `VITE_BACKEND_URL`, `VITE_RAZORPAY_KEY`, then:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open `http://localhost:5173`.
+
+## About
+
+I built this while working at Cross The Skylimits.
